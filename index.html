@@ -22,14 +22,15 @@
 --accent:#ff7a86; --down:#84a9e8; --panel:#201e1b;
 }
 *{box-sizing:border-box}
-html{-webkit-text-size-adjust:100%}
-body{margin:0;background:var(--bg);color:var(--ink);font-family:"Hiragino Kaku Gothic ProN","Hiragino Sans","Yu Gothic UI","Yu Gothic",Meiryo,sans-serif;line-height:1.6}
+html{-webkit-text-size-adjust:100%;overflow-x:clip}
+body{margin:0;overflow-x:clip;background:var(--bg);color:var(--ink);font-family:"Hiragino Kaku Gothic ProN","Hiragino Sans","Yu Gothic UI","Yu Gothic",Meiryo,sans-serif;line-height:1.6}
 a{color:inherit}
 .wrap{max-width:880px;margin:0 auto;padding:14px 16px 56px}
 /* Page head */
 .pagehead{display:flex;align-items:flex-start;justify-content:space-between;gap:12px;margin:2px 0 14px}
+.pagehead>div{flex:1 1 auto;min-width:0}
 .pagehead h1{font-size:22px;font-weight:700;margin:0;line-height:1.35;letter-spacing:.01em}
-.sched{font-size:10.5px;color:var(--muted);margin:4px 0 0;white-space:nowrap}
+.sched{font-size:10.5px;color:var(--muted);margin:4px 0 0}
 .themebtn{flex:0 0 auto;appearance:none;border:1px solid var(--line);border-radius:8px;background:var(--surface);color:var(--ink);font:inherit;font-size:12px;padding:6px 12px;min-height:34px;cursor:pointer}
 .themebtn:active{opacity:.7}
 /* Metals */
