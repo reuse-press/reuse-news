@@ -122,7 +122,7 @@ footer p{margin:0 0 6px}
 <section class="metals" aria-labelledby="metal-h">
 <div class="metals-head">
 <h2 id="metal-h">貴金属相場</h2>
-<p class="asof">田中貴金属 店頭価格（税込・1gあたり）／ 2026年12月05日 09:30（日本時間）公表分が最新（12月5日 17:20確認）</p>
+<p class="asof">田中貴金属 店頭価格（税込・1gあたり）／ 2026年12月05日 09:30（日本時間）公表分が最新（12月5日 20:20確認）</p>
 </div>
 <div class="metal-grid">
 <div class="metal">
@@ -185,14 +185,31 @@ var LABELS = {};
 CATEGORIES.forEach(function(c){ LABELS[c.id] = c.label; });
 
 /* Snapshot of the private edition's getNews data, fetched 2026-12-05
-   17:20 JST (lastUpdatedAt 2026-12-05T08:20:27.098Z). Fields per article:
+   20:20 JST (lastUpdatedAt 2026-12-05T11:21:03.558Z). Fields per article:
    [title, link, sourceName, publishedAt(UTC ISO), summary|null,
     groupId (without "g:" prefix), official 1/0, categoryKey,
     reserved (unused, kept for data compatibility)].
    Thumbnails are not displayed in this public edition. */
-var SNAPSHOT = Date.parse("2026-12-05T08:20:27.098Z");
+var SNAPSHOT = Date.parse("2026-12-05T11:21:03.558Z");
 var DATA = {
 "top":[
+["GoogleのGeminiが2週間でClaudeのコーディング呼び出し14%を奪取、月額200ドルプランのコスパが逆転", "https://finance.biggo.jp/news/48303bdf-d173-46f8-969f-07743daa27a1", "BigGo ファイナンス", "2026-12-05T10:36:00.000Z", null, "https://finance.biggo.jp/news/48303bdf-d173-46f8-969f-07743daa27a1", 0, "ai", null],
+["結果 ｜ 買取大吉 バレーボール アジア選手権2026", "https://www.fujitv.co.jp/sports/volleyball/avc/result.html", "フジテレビ", "2026-12-05T10:33:34.000Z", null, "https://www.fujitv.co.jp/sports/volleyball/avc/result.html", 0, "kaitori-japan", null],
+["［社説］楽天証券情報漏洩 金融の信頼を損なわぬサイバー対策を", "https://www.nikkei.com/article/DGXZQODK0470Q0U6A201C2000000/", "日本経済新聞", "2026-12-05T10:05:00.000Z", null, "https://www.nikkei.com/article/DGXZQODK0470Q0U6A201C2000000/", 0, "nikkei", null],
+["「引越し侍」に関する記事一覧：", "https://rej.media/news/tag_%E5%BC%95%E8%B6%8A%E3%81%97%E4%BE%8D/", "リユース経済新聞", "2026-12-05T09:19:43.000Z", null, "https://rej.media/news/tag_%E5%BC%95%E8%B6%8A%E3%81%97%E4%BE%8D/", 0, "recycle-tsushin", null],
+["「シャルジャ」に関する記事一覧：", "https://rej.media/news/tag_%E3%82%B7%E3%83%A3%E3%83%AB%E3%82%B8%E3%83%A3/", "リユース経済新聞", "2026-12-05T09:13:20.000Z", null, "https://rej.media/news/tag_%E3%82%B7%E3%83%A3%E3%83%AB%E3%82%B8%E3%83%A3/", 0, "recycle-tsushin", null],
+["なでしこ、ブラジル破る", "https://iida.keizai.biz/gpnews/1779642/", "飯田経済新聞", "2026-12-05T09:04:17.000Z", null, "https://iida.keizai.biz/gpnews/1779642/", 0, "reuse-hokuriku", null],
+["アイスタ、エアコン買取専門サイト開設", "https://rej.media/news/detail_13566.php", "リユース経済新聞", "2026-12-05T09:02:25.000Z", null, "https://rej.media/news/detail_13566.php", 0, "reuse-japan", null],
+["世界の金価格は1オンスあたり3,800ドルに迫る勢いで推移しており、SJCの金価格は1テールあたり1億3,800万ベトナムドンまで急騰している。", "https://www.vietnam.vn/ja/gia-vang-the-gioi-ap-sat-3-800-usd-ounce-sjc-vot-len-138-trieu-dong-luong", "Vietnam.vn", "2026-12-05T08:47:58.000Z", null, "https://www.vietnam.vn/ja/gia-vang-the-gioi-ap-sat-3-800-usd-ounce-sjc-vot-len-138-trieu-dong-luong", 0, "metals-news", null],
+["三菱商事、米国で「ガチャ」100店 セガ・タカラトミーと新会社", "https://www.nikkei.com/article/DGXZQOUC058HT0V01C26A1000000/", "日本経済新聞", "2026-12-05T08:30:00.000Z", null, "https://www.nikkei.com/article/DGXZQOUC058HT0V01C26A1000000/", 0, "nikkei", null],
+["メーク費用の政治資金計上「総裁選限り」 高市早苗首相、Xで説明", "https://www.nikkei.com/article/DGXZQOUA051KJ0V01C26A2000000/", "日本経済新聞", "2026-12-05T08:10:27.000Z", null, "https://www.nikkei.com/article/DGXZQOUA051KJ0V01C26A2000000/", 0, "nikkei", null],
+["企業のサイバー対応業務、残業上限規制の例外に 政府が指針検討", "https://www.nikkei.com/article/DGXZQOUA028RC0S6A201C2000000/", "日本経済新聞", "2026-12-05T07:22:32.000Z", null, "https://www.nikkei.com/article/DGXZQOUA028RC0S6A201C2000000/", 0, "nikkei", null],
+["R&Iカンパニーリミテッド、トレーラーハウスを活用した「買取大吉 真庭みかもストア店」をオープン", "https://www.sanyonews.jp/article/2014540?rct=prtimes_chushikoku&kw=%E5%8C%BB%E7%99%82", "山陽新聞", "2026-12-05T05:38:12.000Z", null, "https://www.sanyonews.jp/article/2014540?rct=prtimes_chushikoku&kw=%E5%8C%BB%E7%99%82", 1, "kaitori-japan", null],
+["グーグルが音声AI「Gemini 4 Live」を公開、0.39秒で応答し会話を続けながら依頼を処理する", "https://news.yahoo.co.jp/articles/93aee571ecbd7f48f6c490f37bf2e77d3052b885", "Yahoo!ニュース", "2026-12-05T03:41:00.000Z", null, "https://news.yahoo.co.jp/articles/93aee571ecbd7f48f6c490f37bf2e77d3052b885", 0, "ai", null],
+["関係性を長続きさせる「間（あわい）」を感じること｜荒川和久／独身研究家・コラムニスト", "https://comemo.nikkei.com/n/nebbb5b411062", "日経COMEMO", "2026-12-05T03:35:34.000Z", null, "https://comemo.nikkei.com/n/nebbb5b411062", 0, "nikkei", null],
+["MLB:トランプ米大統領、大リーグのロックアウト介入の可能性", "https://www.nikkei.com/article/DGXZQOKC050WL0V01C26A2000000/", "日本経済新聞", "2026-12-05T03:13:36.000Z", null, "https://www.nikkei.com/article/DGXZQOKC050WL0V01C26A2000000/", 0, "nikkei", null],
+["「米三」に関する記事一覧：", "https://rej.media/news/tag_%E7%B1%B3%E4%B8%89/", "リユース経済新聞", "2026-12-05T03:06:53.000Z", null, "https://rej.media/news/tag_%E7%B1%B3%E4%B8%89/", 0, "recycle-tsushin", null],
+["【新店舗】高価買取おたからやが香川県高松市の「TAKAMATSU ORNE（高松オルネ）」に進出！｜「高価買取おたからや 高松オルネ店」2026年10月5日（月）オープン！", "https://www.sanyonews.jp/article/1999696?kw=%E5%8C%BB%E7%99%82", "山陽新聞", "2026-12-05T01:44:03.000Z", null, "https://www.sanyonews.jp/article/1999696?kw=%E5%8C%BB%E7%99%82", 0, "kaitori-japan", null],
 ["バイクの駐車枠、利用促進へ", "https://saga.keizai.biz/gpnews/1779634/", "佐賀経済新聞", "2026-12-05T08:10:14.000Z", null, "https://saga.keizai.biz/gpnews/1779634/", 0, "reuse-japan", null],
 ["いーふらん、オランダに現地子会社", "https://rej.media/news/detail_13565.php", "リユース経済新聞", "2026-12-05T08:03:28.000Z", null, "https://rej.media/news/detail_13565.php", 0, "reuse-japan", null],
 ["ブックオフ、米ラスベガスに初出店", "https://rej.media/news/detail_13564.php", "リユース経済新聞", "2026-12-05T07:03:12.000Z", null, "https://rej.media/news/detail_13564.php", 0, "reuse-japan", null],
@@ -255,6 +272,7 @@ var DATA = {
 ["ついに北陸上陸！首都圏を中心に大人気の居酒屋「さかな酒場 魚星」が金沢駅前にオープン！市場直送の新鮮な海鮮と圧倒的コスパに感動♪", "https://www.weekend-kanazawa.com/entry/sakana-uosei", "週末、金沢。", "2026-12-04T22:03:56.000Z", null, "https://www.weekend-kanazawa.com/entry/sakana-uosei", 0, "hokuriku-open-close", null]
 ],
 "reuse-japan":[
+["アイスタ、エアコン買取専門サイト開設", "https://rej.media/news/detail_13566.php", "リユース経済新聞", "2026-12-05T09:02:25.000Z", null, "https://rej.media/news/detail_13566.php", 0, "reuse-japan", null],
 ["バイクの駐車枠、利用促進へ", "https://saga.keizai.biz/gpnews/1779634/", "佐賀経済新聞", "2026-12-05T08:10:14.000Z", null, "https://saga.keizai.biz/gpnews/1779634/", 0, "reuse-japan", null],
 ["いーふらん、オランダに現地子会社", "https://rej.media/news/detail_13565.php", "リユース経済新聞", "2026-12-05T08:03:28.000Z", null, "https://rej.media/news/detail_13565.php", 0, "reuse-japan", null],
 ["ブックオフ、米ラスベガスに初出店", "https://rej.media/news/detail_13564.php", "リユース経済新聞", "2026-12-05T07:03:12.000Z", null, "https://rej.media/news/detail_13564.php", 0, "reuse-japan", null],
@@ -290,6 +308,7 @@ var DATA = {
 ["再生数世界一はバッド・バニーさん", "https://saga.keizai.biz/gpnews/1779578/", "佐賀経済新聞", "2026-12-03T09:55:09.000Z", null, "https://saga.keizai.biz/gpnews/1779578/", 0, "reuse-japan", null]
 ],
 "reuse-hokuriku":[
+["なでしこ、ブラジル破る", "https://iida.keizai.biz/gpnews/1779642/", "飯田経済新聞", "2026-12-05T09:04:17.000Z", null, "https://iida.keizai.biz/gpnews/1779642/", 0, "reuse-hokuriku", null],
 ["北陸最大級「ダイソー」複合店 シンプル系の“スタプロ”、かわいい系の「スリーピー」加わる 品定め楽しみ共通レジで会計 福井市のパリオCITY内にオープン (福井テレビ)", "https://news.yahoo.co.jp/articles/5d484eea9d401ea0119590af22446bd4707835d7/", "Yahoo!ニュース", "2026-12-04T10:48:01.000Z", null, "https://www.fukuishimbun.co.jp/articles/-/2763814", 0, "reuse-hokuriku", null],
 ["北陸最大級「ダイソー」複合店 シンプル系の“スタプロ”、かわいい系の「スリーピー」加わる 品定め楽しみ共通レジで会計 福井市のパリオCITY内にオープン（福井テレビ）", "https://news.yahoo.co.jp/articles/5d484eea9d401ea0119590af22446bd4707835d7", "Yahoo!ニュース", "2026-12-04T10:48:01.000Z", "福井市のパリオCITYに4日、大創産業の3ブランドを集めた県内初の複合店が開業した。3階にあったダイソーが食品売り場や薬局のある1階へ移り、売り場を広げたうえ、シンプルで洗練されたデザインのスタンダードプロダクツと、淡い色合いの雑貨やかわいいアクセサリー、化粧品を扱うスリーピーが加わった。3店を合わせた売り場面積は約410坪で、北陸最大級となる。3店舗で選んだ商品は共通レジでまとめて支払え、価格やデザインを見比べながら買い物できる。3世代での買い物も見込まれ、幅広い世代の取り込みにつなげる狙いがある。", "https://www.fukuishimbun.co.jp/articles/-/2763814", 0, "reuse-hokuriku", "iurdwe.jpg"],
 ["「ごみを減らそう！」ポスターコンクール入賞作品", "https://www4.city.kanazawa.lg.jp/soshikikarasagasu/gomigenryosuishinka/gyomuannai/1/3/4/event/32305.html", "金沢市公式ホームページ", "2026-12-04T10:08:21.000Z", null, "https://www4.city.kanazawa.lg.jp/soshikikarasagasu/gomigenryosuishinka/gyomuannai/1/3/4/event/32305.html", 0, "reuse-hokuriku", "1s5owe.jpg"],
@@ -307,6 +326,10 @@ var DATA = {
 ["菅田将暉、“恋人”と古着屋デートへ 無邪気な笑顔を見せる「セカスト」新CM公開", "https://www.fukuishimbun.co.jp/articles/-/2759530", "福井新聞社", "2026-11-30T01:00:00.000Z", null, "https://www.fukuishimbun.co.jp/articles/-/2759530", 0, "reuse-hokuriku", "pu1kwi.jpg"]
 ],
 "recycle-tsushin":[
+["「引越し侍」に関する記事一覧：", "https://rej.media/news/tag_%E5%BC%95%E8%B6%8A%E3%81%97%E4%BE%8D/", "リユース経済新聞", "2026-12-05T09:19:43.000Z", null, "https://rej.media/news/tag_%E5%BC%95%E8%B6%8A%E3%81%97%E4%BE%8D/", 0, "recycle-tsushin", null],
+["「シャルジャ」に関する記事一覧：", "https://rej.media/news/tag_%E3%82%B7%E3%83%A3%E3%83%AB%E3%82%B8%E3%83%A3/", "リユース経済新聞", "2026-12-05T09:13:20.000Z", null, "https://rej.media/news/tag_%E3%82%B7%E3%83%A3%E3%83%AB%E3%82%B8%E3%83%A3/", 0, "recycle-tsushin", null],
+["アイスタ、エアコン買取専門サイト開設", "https://rej.media/news/detail_13566.php", "リユース経済新聞", "2026-12-05T09:02:25.000Z", null, "https://rej.media/news/detail_13566.php", 0, "recycle-tsushin", null],
+["「米三」に関する記事一覧：", "https://rej.media/news/tag_%E7%B1%B3%E4%B8%89/", "リユース経済新聞", "2026-12-05T03:06:53.000Z", null, "https://rej.media/news/tag_%E7%B1%B3%E4%B8%89/", 0, "recycle-tsushin", null],
 ["いーふらん、オランダに現地子会社", "https://rej.media/news/detail_13565.php", "リユース経済新聞", "2026-12-05T08:03:28.000Z", null, "https://rej.media/news/detail_13565.php", 0, "recycle-tsushin", null],
 ["ブックオフ、米ラスベガスに初出店", "https://rej.media/news/detail_13564.php", "リユース経済新聞", "2026-12-05T07:03:12.000Z", null, "https://rej.media/news/detail_13564.php", 0, "recycle-tsushin", null],
 ["「CS」に関する記事一覧：", "https://rej.media/news/tag_CS/", "リユース経済新聞", "2026-12-05T04:29:58.000Z", null, "https://rej.media/news/tag_CS/", 0, "recycle-tsushin", null],
@@ -345,6 +368,12 @@ var DATA = {
 ["「オリエンタルランド」に関する記事一覧：", "https://rej.media/news/tag_%E3%82%AA%E3%83%AA%E3%82%A8%E3%83%B3%E3%82%BF%E3%83%AB%E3%83%A9%E3%83%B3%E3%83%89/", "リユース経済新聞", "2026-12-02T11:05:19.000Z", null, "https://rej.media/news/tag_%E3%82%AA%E3%83%AA%E3%82%A8%E3%83%B3%E3%82%BF%E3%83%AB%E3%83%A9%E3%83%B3%E3%83%89/", 0, "recycle-tsushin", null]
 ],
 "nikkei":[
+["［社説］楽天証券情報漏洩 金融の信頼を損なわぬサイバー対策を", "https://www.nikkei.com/article/DGXZQODK0470Q0U6A201C2000000/", "日本経済新聞", "2026-12-05T10:05:00.000Z", null, "https://www.nikkei.com/article/DGXZQODK0470Q0U6A201C2000000/", 0, "nikkei", null],
+["三菱商事、米国で「ガチャ」100店 セガ・タカラトミーと新会社", "https://www.nikkei.com/article/DGXZQOUC058HT0V01C26A1000000/", "日本経済新聞", "2026-12-05T08:30:00.000Z", null, "https://www.nikkei.com/article/DGXZQOUC058HT0V01C26A1000000/", 0, "nikkei", null],
+["メーク費用の政治資金計上「総裁選限り」 高市早苗首相、Xで説明", "https://www.nikkei.com/article/DGXZQOUA051KJ0V01C26A2000000/", "日本経済新聞", "2026-12-05T08:10:27.000Z", null, "https://www.nikkei.com/article/DGXZQOUA051KJ0V01C26A2000000/", 0, "nikkei", null],
+["企業のサイバー対応業務、残業上限規制の例外に 政府が指針検討", "https://www.nikkei.com/article/DGXZQOUA028RC0S6A201C2000000/", "日本経済新聞", "2026-12-05T07:22:32.000Z", null, "https://www.nikkei.com/article/DGXZQOUA028RC0S6A201C2000000/", 0, "nikkei", null],
+["関係性を長続きさせる「間（あわい）」を感じること｜荒川和久／独身研究家・コラムニスト", "https://comemo.nikkei.com/n/nebbb5b411062", "日経COMEMO", "2026-12-05T03:35:34.000Z", null, "https://comemo.nikkei.com/n/nebbb5b411062", 0, "nikkei", null],
+["MLB:トランプ米大統領、大リーグのロックアウト介入の可能性", "https://www.nikkei.com/article/DGXZQOKC050WL0V01C26A2000000/", "日本経済新聞", "2026-12-05T03:13:36.000Z", null, "https://www.nikkei.com/article/DGXZQOKC050WL0V01C26A2000000/", 0, "nikkei", null],
 ["NVIDIAフアン氏「知らない」122回 米下院が議事録公開", "https://www.nikkei.com/article/DGXZQOGN050U40V01C26A2000000/", "日本経済新聞", "2026-12-05T06:21:44.000Z", null, "https://www.nikkei.com/article/DGXZQOGN050U40V01C26A2000000/", 0, "nikkei", null],
 ["ロシア、英仏大使を呼び抗議 日本語の「怪文書」もとに情報戦か", "https://www.nikkei.com/article/DGXZQOGR0502O0V01C26A2000000/", "日本経済新聞", "2026-12-05T05:51:51.000Z", null, "https://www.nikkei.com/article/DGXZQOGR0502O0V01C26A2000000/", 0, "nikkei", null],
 ["SK、日本や米台にAI半導体の研究拠点計画 高度人材を現地採用増", "https://www.nikkei.com/article/DGXZQOGM04CIH0U6A201C2000000/", "日本経済新聞", "2026-12-05T05:50:46.000Z", null, "https://www.nikkei.com/article/DGXZQOGM04CIH0U6A201C2000000/", 0, "nikkei", null],
@@ -477,6 +506,7 @@ var DATA = {
 ["ｱﾋﾟﾅ富山新庄店の入荷情報｜いま置いてあるガチャガチャ・プライズ・キャラクターくじ", "https://charagoo.jp/shop/toyama/2c58048bc7/", "キャラグー", "2026-11-28T08:40:23.000Z", null, "https://charagoo.jp/shop/toyama/2c58048bc7/", 0, "tcg-hokuriku", null]
 ],
 "tcg-japan":[
+["もう応募した？激レアな『ポケカ』30周年記念商品がポケセンオンラインで抽選販売 1枚目の写真・画像", "https://www.inside-games.jp/article/2026/12/05/192133.html", "インサイド", "2026-12-04T23:15:03.000Z", null, "https://www.inside-games.jp/article/2026/12/05/192133.html", 0, "tcg-japan", null],
 ["イラストレーターしまりすゆきち、関西初の個展開催 『ポケカ』やVTuberのイラストで活躍", "https://kai-you.net/article/97343", "KAI-YOU", "2026-12-05T02:24:00.000Z", null, "https://kai-you.net/article/97343", 0, "tcg-japan", null],
 ["もう応募した？激レアな『ポケカ』30周年記念商品がポケセンオンラインで抽選販売 (インサイド)", "https://news.yahoo.co.jp/articles/e432d9c6163776e0be142da6160df93700d5281a/", "Yahoo!ニュース", "2026-12-04T23:15:03.000Z", null, "https://www.inside-games.jp/article/2026/12/05/192133.html", 0, "tcg-japan", null],
 ["もう応募した？激レアな『ポケカ』30周年記念商品がポケセンオンラインで抽選販売", "https://www.inside-games.jp/article/2026/12/05/192133.html", "インサイド", "2026-12-04T23:15:03.000Z", null, "https://www.inside-games.jp/article/2026/12/05/192133.html", 0, "tcg-japan", null],
@@ -494,6 +524,9 @@ var DATA = {
 ["12/16(水)発売 24th Single『エトランス・フィーバー』 CD SHOPチェーン別購入者特典決定！", "https://www.universal-music.co.jp/bullettrain/news/2026-12-04/", "UNIVERSAL MUSIC JAPAN", "2026-12-04T09:00:32.000Z", null, "https://www.universal-music.co.jp/bullettrain/news/2026-12-04/", 0, "tcg-japan", "1a77nsf.jpg"]
 ],
 "kaitori-japan":[
+["結果 ｜ 買取大吉 バレーボール アジア選手権2026", "https://www.fujitv.co.jp/sports/volleyball/avc/result.html", "フジテレビ", "2026-12-05T10:33:34.000Z", null, "https://www.fujitv.co.jp/sports/volleyball/avc/result.html", 0, "kaitori-japan", null],
+["R&Iカンパニーリミテッド、トレーラーハウスを活用した「買取大吉 真庭みかもストア店」をオープン", "https://www.sanyonews.jp/article/2014540?rct=prtimes_chushikoku&kw=%E5%8C%BB%E7%99%82", "山陽新聞", "2026-12-05T05:38:12.000Z", null, "https://www.sanyonews.jp/article/2014540?rct=prtimes_chushikoku&kw=%E5%8C%BB%E7%99%82", 1, "kaitori-japan", null],
+["【新店舗】高価買取おたからやが香川県高松市の「TAKAMATSU ORNE（高松オルネ）」に進出！｜「高価買取おたからや 高松オルネ店」2026年10月5日（月）オープン！", "https://www.sanyonews.jp/article/1999696?kw=%E5%8C%BB%E7%99%82", "山陽新聞", "2026-12-05T01:44:03.000Z", null, "https://www.sanyonews.jp/article/1999696?kw=%E5%8C%BB%E7%99%82", 0, "kaitori-japan", null],
 ["いーふらん、オランダに現地子会社", "https://rej.media/news/detail_13565.php", "リユース経済新聞", "2026-12-05T08:03:28.000Z", null, "https://rej.media/news/detail_13565.php", 0, "kaitori-japan", null],
 ["登川に、金・貴金属やブランド品などの買取専門店「買取大吉 沖縄登川店」が12/1にオープンしました。", "https://okinawa-uruma.goguynet.jp/2026/12/05/daikichi-noborikawa-open/", "地域ニュースサイト号外NET", "2026-12-05T05:15:00.000Z", null, "https://okinawa-uruma.goguynet.jp/2026/12/05/daikichi-noborikawa-open/", 0, "kaitori-japan", null],
 ["高価買取おたからやが千葉県成田市の「ウニクス成田」に進出！｜「高価買取おたからやウニクス成田店」2026年11月30日（月）オープン！", "https://zushi-hayama.keizai.biz/release/697869/", "逗子葉山経済新聞", "2026-12-05T04:06:01.000Z", null, "https://zushi-hayama.keizai.biz/release/697869/", 0, "kaitori-japan", null],
@@ -519,6 +552,7 @@ var DATA = {
 ["一日で20センチ前後の降雪！市内各地で一気に冬景色に 北海道各地で大雪［2026年12月4日］", "https://ebetsunopporo.com/?p=58172", "江別・野幌 情報ナビ", "2026-12-04T07:04:32.000Z", null, "https://ebetsunopporo.com/?p=58172", 0, "kaitori-japan", null]
 ],
 "kaitori-hokuriku":[
+["結果 ｜ 買取大吉 バレーボール アジア選手権2026", "https://www.fujitv.co.jp/sports/volleyball/avc/result.html", "フジテレビ", "2026-12-05T10:33:34.000Z", null, "https://www.fujitv.co.jp/sports/volleyball/avc/result.html", 0, "kaitori-hokuriku", null],
 ["高価買取おたからやが愛知県春日井市の「ライフガーデン勝川」に進出！｜「高価買取おたからやライフガーデン勝川店」2026年12月1日（火）オープン！", "https://www.sankei.com/pressrelease/prtimes/HOCFJRUIXZOFTA4CUUGEUZFXAM/", "産経ニュース", "2026-12-05T00:20:00.000Z", null, "https://news.livedoor.com/pr_article/detail/32985833/image/58050182/", 1, "kaitori-hokuriku", null],
 ["スペシャル歴史教室「海女とモッコとなんぼや踊り唄」 | 福井のグルメ・おでかけ・イベント情報 | 月刊ｆｕ", "https://www.fukuishimbun.co.jp/feature/fu/event?id=6b1249ac905bd47b73000000", "福井新聞社", "2026-12-04T08:06:56.000Z", null, "https://www.fukuishimbun.co.jp/feature/fu/event?id=6b1249ac905bd47b73000000", 0, "kaitori-hokuriku", "1x1dp8i.jpg"],
 ["『バレーボール アジア選手権2026』中継キャッチコピーは“駆けあがれ「最高の先へ！」” 石川祐希ら代表選手自らが決定", "https://www.sanyonews.jp/article/1968019?rct=oricon_news&kw=2024%3Cbr%20/%3E%20%20%20%20%20%20%3C/a%3E%3C/p%3E%3Cp%3E%20%20%20%20%20%20%3Ca%20href=", "山陽新聞", "2026-12-04T05:23:32.000Z", null, "https://www.sanyonews.jp/article/1968019?rct=oricon_news&kw=2024%3Cbr%20/%3E%20%20%20%20%20%20%3C/a%3E%3C/p%3E%3Cp%3E%20%20%20%20%20%20%3Ca%20href=", 0, "kaitori-hokuriku", null],
@@ -527,6 +561,7 @@ var DATA = {
 ["富山県東部☆2026年10月･11月･12月オープンのお店・施設まとめ！11/29追加あり", "https://toyama-watch.com/archives/32892", "富山ウォッチ", "2026-11-29T10:55:12.000Z", null, "https://toyama-watch.com/archives/32892", 0, "kaitori-hokuriku", null]
 ],
 "metals-news":[
+["世界の金価格は1オンスあたり3,800ドルに迫る勢いで推移しており、SJCの金価格は1テールあたり1億3,800万ベトナムドンまで急騰している。", "https://www.vietnam.vn/ja/gia-vang-the-gioi-ap-sat-3-800-usd-ounce-sjc-vot-len-138-trieu-dong-luong", "Vietnam.vn", "2026-12-05T08:47:58.000Z", null, "https://www.vietnam.vn/ja/gia-vang-the-gioi-ap-sat-3-800-usd-ounce-sjc-vot-len-138-trieu-dong-luong", 0, "metals-news", null],
 ["ゴールド価格予想：2026年末に金価格は上昇する?", "https://www.ebc.com/jp/forex/321130.html", "EBC Financial Group", "2026-12-05T04:15:00.000Z", null, "https://www.ebc.com/jp/forex/321130.html", 0, "metals-news", null],
 ["金相場価格デイリーコメント週間まとめ（11/30〜12/4）｜水野崇", "https://mbp-japan.com/tokyo/mizuno/column/5247189/", "JIJICO", "2026-12-05T02:36:32.000Z", null, "https://mbp-japan.com/tokyo/mizuno/column/5247189/", 0, "metals-news", null],
 ["「金相場下落後も貴金属が買取の中心 「金は高く売れる」印象が強い」", "https://rej.media/news/detail_13553.php", "リユース経済新聞", "2026-12-05T02:01:14.000Z", null, "https://rej.media/news/detail_13553.php", 0, "metals-news", null],
@@ -564,6 +599,8 @@ var DATA = {
 ["＜画像2 / 4＞株価暴落のリスクを抑える金(ゴールド)への資産配分を考える", "https://www.walkerplus.com/article/1185227/", "ウォーカープラス", "2026-12-01T20:34:49.000Z", null, "https://www.walkerplus.com/article/1185227/", 0, "metals-news", "1h0m8us.jpg"]
 ],
 "ai":[
+["GoogleのGeminiが2週間でClaudeのコーディング呼び出し14%を奪取、月額200ドルプランのコスパが逆転", "https://finance.biggo.jp/news/48303bdf-d173-46f8-969f-07743daa27a1", "BigGo ファイナンス", "2026-12-05T10:36:00.000Z", null, "https://finance.biggo.jp/news/48303bdf-d173-46f8-969f-07743daa27a1", 0, "ai", null],
+["グーグルが音声AI「Gemini 4 Live」を公開、0.39秒で応答し会話を続けながら依頼を処理する", "https://news.yahoo.co.jp/articles/93aee571ecbd7f48f6c490f37bf2e77d3052b885", "Yahoo!ニュース", "2026-12-05T03:41:00.000Z", null, "https://news.yahoo.co.jp/articles/93aee571ecbd7f48f6c490f37bf2e77d3052b885", 0, "ai", null],
 ["アンソロピック：株価・株式情報", "https://finance.yahoo.co.jp/quote/ANT", "Yahoo!ファイナンス", "2026-12-05T05:11:00.000Z", null, "https://finance.yahoo.co.jp/quote/ANT", 0, "ai", "1yrtcfw.jpg"],
 ["NvidiaのCEOは、米国議会からの圧力に直面している。", "https://www.vietnam.vn/ja/ceo-nvidia-doi-mat-suc-ep-tu-quoc-hoi-my", "Vietnam.vn", "2026-12-05T04:11:06.000Z", null, "https://www.vietnam.vn/ja/ceo-nvidia-doi-mat-suc-ep-tu-quoc-hoi-my", 0, "ai", null],
 ["イーロン・マスクは公聴会後、NvidiaのCEOであるジェンセン・フアンを擁護した。", "https://www.vietnam.vn/ja/elon-musk-benh-vuc-ceo-nvidia-jensen-huang-sau-phien-dieu-tran", "Vietnam.vn", "2026-12-05T04:01:22.000Z", null, "https://www.vietnam.vn/ja/elon-musk-benh-vuc-ceo-nvidia-jensen-huang-sau-phien-dieu-tran", 0, "ai", null],
@@ -618,7 +655,7 @@ if(name.indexOf(SOURCE_RANK[i][0]) !== -1){ return SOURCE_RANK[i][1];}
 return 50;
 }
 function repScore(a){
-return (a[4]? 10000: 0) + sourceRank(a[2]) * 10 + (a[8]? 100: 0);
+return (a[4]? 10000: 0) + (a[6]? 5000: 0) + sourceRank(a[2]) * 10 + (a[8]? 100: 0);
 }
 
 function groupsFor(catId){
