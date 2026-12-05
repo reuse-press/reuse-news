@@ -91,13 +91,6 @@ a{color:inherit}
 .ttl{font-family:"Hiragino Mincho ProN","Yu Mincho",YuMincho,serif;font-size:19px;font-weight:700;line-height:1.5;margin:0}
 .head:hover .ttl{text-decoration:underline;text-underline-offset:3px}
 .meta{font-size:12.5px;color:var(--muted);margin:5px 0 0;display:flex;flex-wrap:wrap;gap:4px 10px}
-.thumb{flex:0 0 auto;width:96px;margin:2px 0 0}
-.thumb img{display:block;width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:8px;background:var(--panel)}
-.thumb figcaption{font-size:10px;color:var(--muted);text-align:right;margin-top:3px;line-height:1.4}
-@media (max-width:560px){.thumb{width:80px}}
-.thumb-lg{margin:0 0 12px}
-.thumb-lg img{display:block;width:100%;max-height:340px;object-fit:cover;border-radius:10px;background:var(--panel)}
-.thumb-lg figcaption{font-size:11px;color:var(--muted);margin-top:4px;line-height:1.4}
 .detail{margin-top:11px}
 .summary{font-size:14px;line-height:1.8;margin:0;background:var(--panel);padding:12px 14px;border-radius:10px}
 .readbtn{display:inline-block;margin-top:11px;border:1px solid var(--ink);border-radius:8px;padding:8px 18px;font-size:13px;font-weight:700;text-decoration:none;min-height:38px;line-height:1.5}
@@ -166,7 +159,7 @@ footer p{margin:0 0 6px}
 </main>
 
 <footer>
-<p>見出しを押すと要約が開きます。「原文で読む」から各媒体の<strong>記事ページ</strong>へ進めます。日経など有料媒体は、見出しとリンク先での提供になります。写真は各記事ページのものを使用し、出典を併記しています。</p>
+<p>見出しを押すと要約が開きます。「原文で読む」から各媒体の<strong>記事ページ</strong>へ進めます。日経など有料媒体は、見出しとリンク先での提供になります。</p>
 <p>同じ話題の記事は1本にまとめ、残りは「他の報道」から開けます。中身は3時間おきに新しい記事へ差し替えて再公開されます。記事は7日を過ぎたら載せません。</p>
 </footer>
 </div>
@@ -195,9 +188,8 @@ CATEGORIES.forEach(function(c){ LABELS[c.id] = c.label; });
    11:20 JST (lastUpdatedAt 2026-12-05T02:20:15.177Z). Fields per article:
    [title, link, sourceName, publishedAt(UTC ISO), summary|null,
     groupId (without "g:" prefix), official 1/0, categoryKey,
-    thumbnail file under assets/thumbs/ or null].
-   Thumbnails are the article pages' own images, copied from the
-   private edition's blob store and downscaled to max width 640. */
+    reserved (unused, kept for data compatibility)].
+   Thumbnails are not displayed in this public edition. */
 var SNAPSHOT = Date.parse("2026-12-05T02:20:15.177Z");
 var DATA = {
 "top":[
@@ -685,9 +677,9 @@ function p(n){ return (n < 10? '0': '') + n;}
 return (d.getUTCMonth() + 1) + '月' + d.getUTCDate() + '日 ' + p(d.getUTCHours()) + ':' + p(d.getUTCMinutes());
 }
 
-/* Representative scoring mirrors the private edition: an article with a
-   digest first, then source reliability, then having a thumbnail;
-   recency breaks ties. Groups are ordered by their newest article. */
+/* Representative scoring: an article with a digest first, then source
+   reliability; recency breaks ties. Groups are ordered by their
+   newest article. */
 var SOURCE_RANK = [
 ['日本経済新聞',100],['リユース経済新聞',95],['NHK',90],['時事通信',90],
 ['共同通信',90],['読売新聞',85],['朝日新聞',85],['毎日新聞',85],
@@ -701,7 +693,7 @@ if(name.indexOf(SOURCE_RANK[i][0]) !== -1){ return SOURCE_RANK[i][1];}
 return 50;
 }
 function repScore(a){
-return (a[4]? 10000: 0) + sourceRank(a[2]) * 10 + (a[8]? 100: 0);
+return (a[4]? 10000: 0) + sourceRank(a[2]) * 10;
 }
 
 function groupsFor(catId){
@@ -753,22 +745,6 @@ m.appendChild(s1); m.appendChild(s2);
 return m;
 }
 
-function thumbFigure(a, cls){
-var fig = document.createElement('figure');
-fig.className = cls;
-var img = document.createElement('img');
-img.src = 'assets/thumbs/' + a[8];
-img.alt = '';
-img.loading = 'lazy';
-fig.appendChild(img);
-if(a[2]){
-var cap = document.createElement('figcaption');
-cap.textContent = '写真：' + a[2];
-fig.appendChild(cap);
-}
-return fig;
-}
-
 function render(){
 var groups = groupsFor(current);
 var total = 0;
@@ -805,9 +781,6 @@ hmain.appendChild(catrow);
 hmain.appendChild(ttl);
 hmain.appendChild(metaLine(rep));
 head.appendChild(hmain);
-if(rep[8]){
-head.appendChild(thumbFigure(rep, 'thumb'));
-}
 var chev = document.createElement('span');
 chev.className = 'chev';
 chev.textContent = '▾';
@@ -817,9 +790,6 @@ head.appendChild(chev);
 var detail = document.createElement('div');
 detail.className = 'detail';
 detail.hidden = true;
-if(rep[8]){
-detail.appendChild(thumbFigure(rep, 'thumb-lg'));
-}
 if(rep[4]){
 var sum = document.createElement('p');
 sum.className = 'summary';
