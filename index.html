@@ -62,6 +62,17 @@ a{color:inherit}
 .tabs button{flex:0 0 auto;appearance:none;border:0;background:transparent;color:var(--muted);font:inherit;font-size:13.5px;padding:9px 13px;min-height:40px;cursor:pointer;white-space:nowrap}
 .tabs button[aria-selected="true"]{color:var(--bg);background:var(--ink);font-weight:700}
 .tabs button:focus-visible{outline:2px solid var(--accent);outline-offset:-2px}
+/* PC (wide) view: the 14 tabs do not fit one row inside the 880px column
+   and the strip hides its scrollbar, so a mouse user had no way to reach
+   the tabs past ブックオフ本部. Wrap the tabs onto multiple rows instead
+   of scrolling, so every tab is visible and clickable. Narrow (phone)
+   widths keep the single-row swipe scroll below. */
+@media (min-width:701px){
+.tabs{flex-wrap:wrap;overflow-x:visible}
+}
+/* While the strip still scrolls (narrow widths), let a mouse drag it. */
+.tabs.dragging{cursor:grabbing}
+.tabs.dragging button{pointer-events:none}
 /* Toolbar */
 .toolbar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between;padding:12px 0 2px}
 .count{font-size:12.5px;color:var(--muted);margin:0}
@@ -896,6 +907,48 @@ b.setAttribute('aria-selected', c.id === current? 'true': 'false');
 b.addEventListener('click', function(){ selectTab(c.id, b);});
 tabsEl.appendChild(b);
 });
+
+/* Mouse support for the still-scrollable (narrow) tab strip: a vertical
+   wheel over the strip scrolls it sideways, and click-drag scrolls it
+   too. On wide screens the tabs wrap (see CSS) and neither is needed.
+   A real drag must not also fire the tab's click. */
+var dragMoved = false;
+tabsEl.addEventListener('wheel', function(e){
+if(tabsEl.scrollWidth <= tabsEl.clientWidth){ return;}
+var d = Math.abs(e.deltaY) >= Math.abs(e.deltaX)? e.deltaY: e.deltaX;
+if(!d){ return;}
+var before = tabsEl.scrollLeft;
+tabsEl.scrollLeft += d;
+if(tabsEl.scrollLeft !== before){ e.preventDefault();}
+}, {passive: false});
+var dragOn = false, dragX = 0, dragSL = 0;
+tabsEl.addEventListener('pointerdown', function(e){
+if(e.pointerType !== 'mouse' || e.button !== 0){ return;}
+if(tabsEl.scrollWidth <= tabsEl.clientWidth){ return;}
+dragOn = true; dragMoved = false;
+dragX = e.clientX; dragSL = tabsEl.scrollLeft;
+});
+tabsEl.addEventListener('pointermove', function(e){
+if(!dragOn){ return;}
+var dx = e.clientX - dragX;
+if(Math.abs(dx) > 6){
+dragMoved = true;
+tabsEl.classList.add('dragging');
+tabsEl.scrollLeft = dragSL - dx;
+}
+});
+function dragEnd(){
+dragOn = false;
+tabsEl.classList.remove('dragging');
+/* dragMoved is read by the capture click handler below; clear it
+   after that click has passed. */
+setTimeout(function(){ dragMoved = false;}, 0);
+}
+tabsEl.addEventListener('pointerup', dragEnd);
+tabsEl.addEventListener('pointercancel', dragEnd);
+tabsEl.addEventListener('click', function(e){
+if(dragMoved){ e.stopPropagation(); e.preventDefault();}
+}, true);
 
 function selectTab(id, btn){
 if(id === current){ return;}
