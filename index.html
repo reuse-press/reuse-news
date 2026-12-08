@@ -791,14 +791,6 @@ if(current!== 'top'){ return LABELS[current];}
 return LABELS[a[7]] || 'トップ';
 }
 
-/* A link still pointing at news.google.com was never resolved to the
-   article page; opening it lands on Google's error/redirect page.
-   Such articles get no outbound link at all (no read button, and no
-   link wrapped around the headline in the "other coverage" list). */
-function isUnresolved(url){
-return /^https?:\/\/news\.google\.com\//i.test(url || '');
-}
-
 function metaLine(a){var m = document.createElement('p');
 m.className = 'meta';
 var s1 = document.createElement('span');
@@ -860,7 +852,6 @@ sum.className = 'summary';
 sum.textContent = rep[4];
 detail.appendChild(sum);
 }
-if(!isUnresolved(rep[1])){
 var read = document.createElement('a');
 read.className = 'readbtn';
 read.href = rep[1];
@@ -868,7 +859,6 @@ read.target = '_blank';
 read.rel = 'noopener noreferrer';
 read.textContent = '原文で読む';
 detail.appendChild(read);
-}
 
 if(g.others.length > 0){
 var ob = document.createElement('button');
@@ -881,12 +871,10 @@ ol.className = 'others';
 ol.hidden = true;
 g.others.forEach(function(o){
 var oli = document.createElement('li');
-var oa = isUnresolved(o[1])? document.createElement('div'): document.createElement('a');
-if(oa.tagName === 'A'){
+var oa = document.createElement('a');
 oa.href = o[1];
 oa.target = '_blank';
 oa.rel = 'noopener noreferrer';
-}
 var ot = document.createElement('p');
 ot.className = 'ot';
 ot.textContent = o[0];
